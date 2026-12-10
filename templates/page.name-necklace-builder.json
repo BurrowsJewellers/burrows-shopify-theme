@@ -10,6 +10,7 @@
     "builder": {
       "type": "name-necklace-builder",
       "settings": {
+        "eyebrow": "Made to order",
         "api_base": "https://dashboard.burrowsjewellers.com.au/name-necklace/api",
         "fonts_base": "https://dashboard.burrowsjewellers.com.au/name-necklace/fonts",
         "default_alloy": "ag925",
